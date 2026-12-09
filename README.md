@@ -1,6 +1,5 @@
 # CampusCare: AFIT Lost & Found and Safety Reporting module
 
-CSC441 Human-Computer Interaction term project, Group 10 (Topic 10).
 This is a clickable prototype built as a module of the AFIT Student Portal. Students use it to:
 
 - report a lost item,
