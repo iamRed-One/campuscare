@@ -1,0 +1,137 @@
+/* ==========================================================================
+   CampusCare design tokens: AFIT Student Portal design system
+   Sampled from student.afit.edu.ng (Bootstrap 5 + KaiAdmin theme) so the
+   module sits inside the portal without looking bolted on:
+     sidebar      #1a2035   portal sidebar navy
+     primary      #003366   AFIT navy (portal Login button)
+     text         #2a2f5b   portal heading/body ink
+     background   #f5f7fd   portal page background
+     cards        white, 10px radius, soft shadow
+     font         Public Sans
+
+   Meaning colours (report, Section 3.6) keep their roles:
+     lost = blue, found = green, safety = amber, danger = red.
+   The portal's own green and orange are too light for text, so each meaning
+   has a base, a "strong" shade for text (4.5:1+) and a tint for backgrounds.
+   ========================================================================== */
+
+:root {
+  color-scheme: light;
+
+  /* Surfaces */
+  --c-bg: #f5f7fd;
+  --c-surface: #ffffff;
+  --c-surface-sunken: #f2f4f9;
+  --c-border: #ebedf2;
+  --c-border-strong: #cfd4de;
+
+  /* Sidebar (always dark, as in the portal) */
+  --c-sidebar: #1a2035;
+  --c-sidebar-raised: #222a43;
+  --c-sidebar-text: #b9babf;
+  --c-sidebar-strong: #ffffff;
+  --c-sidebar-muted: #8b8fa0;
+
+  /* Text */
+  --c-text: #2a2f5b;
+  --c-text-muted: #5c6178;     /* 6.1:1 on --c-bg */
+  --c-text-subtle: #6b7086;    /* 4.9:1 on white, metadata only */
+
+  /* Primary action: AFIT navy */
+  --c-primary: #003366;
+  --c-primary-hover: #00264d;
+  --c-on-primary: #ffffff;
+  --c-focus: #1572e8;
+
+  /* Meaning colours */
+  --c-lost: #1572e8;   --c-lost-strong: #0b4fa8;   --c-lost-tint: #e8f1fd;
+  --c-found: #1d8a22;  --c-found-strong: #14641a;  --c-found-tint: #e7f6e8;
+  --c-safety: #e08a00; --c-safety-strong: #8a4f00; --c-safety-tint: #fff4e0;
+  --c-danger: #d6333c; --c-danger-strong: #a3222a; --c-danger-tint: #fdecec;
+  --c-on-danger: #ffffff;
+
+  --c-scrim: rgb(16 20 36 / 0.55);
+  --shadow-sm: 0 1.75px 3.5px rgb(0 0 0 / 0.075);
+  --shadow-md: 0 4px 14px rgb(26 32 53 / 0.08), 0 1px 3px rgb(26 32 53 / 0.05);
+  --shadow-lg: 0 18px 48px rgb(26 32 53 / 0.2), 0 4px 12px rgb(26 32 53 / 0.08);
+
+  /* Type */
+  --font-sans: "Public Sans", "Segoe UI", system-ui, -apple-system, Roboto, Arial, sans-serif;
+  --font-mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+  --fs-xs: 0.8125rem;   /* 13px: timestamps, metadata */
+  --fs-sm: 0.875rem;    /* 14px: hints, labels in tables (portal body size) */
+  --fs-md: 1rem;        /* 16px: form text and inputs (prevents iOS zoom) */
+  --fs-lg: 1.25rem;     /* 20px: card titles (portal .card-title) */
+  --fs-xl: 1.75rem;     /* 28px: page title */
+  --lh-tight: 1.2;
+  --lh-snug: 1.35;
+  --lh-body: 1.55;
+
+  /* Spacing: 4px scale */
+  --s-1: 0.25rem; --s-2: 0.5rem;  --s-3: 0.75rem; --s-4: 1rem;
+  --s-5: 1.25rem; --s-6: 1.5rem;  --s-8: 2rem;    --s-10: 2.5rem;
+
+  /* Shape (portal: inputs/buttons 8px, cards 10px) */
+  --r-sm: 0.375rem;
+  --r-md: 0.5rem;
+  --r-lg: 0.625rem;
+  --r-xl: 1rem;
+  --r-pill: 999px;
+  --border-w: 1px;
+
+  /* Layout */
+  --sidebar-w: 16.5rem;
+  --header-h: 4.25rem;
+  --content-max: 76rem;
+
+  /* Interaction */
+  --tap: 2.75rem;          /* 44px minimum touch target */
+  --tap-lg: 3rem;          /* 48px primary form buttons */
+  --ease-out: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --ease-in: cubic-bezier(0.4, 0, 1, 1);
+  --dur-fast: 120ms;
+  --dur: 200ms;
+  --dur-slow: 280ms;
+
+  /* Layers */
+  --z-sticky: 5;
+  --z-header: 10;
+  --z-sidebar: 30;
+  --z-toast: 40;
+  --z-tools: 50;
+
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+}
+
+/* Dark theme: off by default (light is the portal default). Students switch
+   it on with the toggle in the top bar; the choice is remembered. */
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --c-bg: #11152a;
+  --c-surface: #1a2035;
+  --c-surface-sunken: #232a43;
+  --c-border: #2c3452;
+  --c-border-strong: #424b6b;
+  --c-sidebar: #0d1122;
+  --c-sidebar-raised: #182036;
+  --c-text: #e8eaf3;
+  --c-text-muted: #b0b5c9;
+  --c-text-subtle: #9aa0b6;
+  --c-primary: #8fb4ff;
+  --c-primary-hover: #b0caff;
+  --c-on-primary: #0b1430;
+  --c-focus: #8fb4ff;
+  --c-lost: #7aaeff;   --c-lost-strong: #bcd5ff;   --c-lost-tint: rgb(122 174 255 / 0.14);
+  --c-found: #5fd08f;  --c-found-strong: #a3e9bf;  --c-found-tint: rgb(95 208 143 / 0.13);
+  --c-safety: #ffb44d; --c-safety-strong: #ffd6a1; --c-safety-tint: rgb(255 180 77 / 0.13);
+  --c-danger: #ff7f86; --c-danger-strong: #ffb8bc; --c-danger-tint: rgb(255 127 134 / 0.14);
+  --c-on-danger: #2a0507;
+  --c-scrim: rgb(0 0 0 / 0.65);
+  --shadow-sm: none;
+  --shadow-md: none;
+  --shadow-lg: 0 18px 48px rgb(0 0 0 / 0.5);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root { --dur-fast: 0ms; --dur: 0ms; --dur-slow: 0ms; }
+}

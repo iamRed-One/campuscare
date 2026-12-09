@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="Report a non-emergency safety or facility problem on campus, such as a broken light, faulty lock or spill.">
+  <meta name="theme-color" content="#1a2035">
+  <title>Report a safety or facility issue · CampusCare · AFIT Student Portal</title>
+  <link rel="icon" href="assets/img/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="icon" href="assets/img/icon-192.png" sizes="192x192" type="image/png">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <link rel="preload" href="assets/fonts/public-sans-variable.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/tokens.css">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/layout.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/icons.css">
+  <script src="assets/js/theme.js"></script>
+  <script src="assets/js/data.js" defer></script>
+  <script src="assets/js/store.js" defer></script>
+  <script src="assets/js/ui.js" defer></script>
+  <script src="assets/js/wizard.js" defer></script>
+</head>
+<body class="has-actionbar" data-flow="safety">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <div class="wrapper">
+    <aside class="sidebar" id="sidebar" aria-label="CampusCare menu">
+      <div class="sidebar__brand">
+        <a class="sidebar__home" href="index.html">
+          <img src="assets/img/afit-crest.png" width="145" height="160" alt="Air Force Institute of Technology crest">
+          <span><span class="sidebar__name">CampusCare</span><span class="sidebar__sub">AFIT Student Portal</span></span>
+        </a>
+        <button type="button" class="sidebar__close" data-nav-close aria-label="Close menu"><span class="icon i-x" aria-hidden="true"></span></button>
+      </div>
+      <nav class="sidebar__nav" aria-label="CampusCare">
+        <p class="sidebar__section">CampusCare</p>
+        <a class="sidebar__link" href="index.html"><span class="icon i-layout-dashboard" aria-hidden="true"></span><span>Dashboard</span></a>
+        <a class="sidebar__link" href="lost.html"><span class="icon i-search" aria-hidden="true"></span><span>Report a lost item</span></a>
+        <a class="sidebar__link" href="found.html"><span class="icon i-hand-heart" aria-hidden="true"></span><span>Hand in a found item</span></a>
+        <a class="sidebar__link" href="safety.html" aria-current="page"><span class="icon i-wrench" aria-hidden="true"></span><span>Safety or facility issue</span></a>
+        <a class="sidebar__link" href="reports.html" id="my-reports-link" data-badge><span class="icon i-clipboard-list" aria-hidden="true"></span><span>My reports</span></a>
+        <a class="sidebar__link" href="browse.html"><span class="icon i-package-search" aria-hidden="true"></span><span>Handed-in items</span></a>
+        <a class="sidebar__link" href="track.html"><span class="icon i-scan-search" aria-hidden="true"></span><span>Track a report</span></a>
+        <p class="sidebar__section">Student Portal</p>
+        <a class="sidebar__link" href="https://student.afit.edu.ng/portal/public/student/dashboard" rel="noopener"><span class="icon i-external-link" aria-hidden="true"></span><span>Back to Student Portal</span></a>
+      </nav>
+      <div class="sidebar__help" role="note">
+        <strong>Emergency?</strong>
+        Do not use this portal. Call Air Police on <a href="tel:08061771734">0806&nbsp;177&nbsp;1734</a> or see <a href="emergency.html">all numbers</a>.
+      </div>
+    </aside>
+
+    <div class="main-panel">
+      <header class="main-header">
+        <button type="button" class="nav-toggle" data-nav-open aria-controls="sidebar" aria-expanded="false" aria-label="Open menu"><span class="icon i-menu" aria-hidden="true"></span></button>
+        <a class="main-header__brand" href="index.html"><img src="assets/img/afit-crest.png" width="145" height="160" alt=""><span class="main-header__name">CampusCare</span></a>
+        <form class="header-search" role="search" action="browse.html" method="get">
+          <span class="icon i-search" aria-hidden="true"></span>
+          <label class="sr-only" for="header-q">Search handed-in items</label>
+          <input id="header-q" name="q" type="search" autocomplete="off" placeholder="Search handed-in items…">
+        </form>
+        <span class="main-header__spacer"></span>
+        <button type="button" class="icon-btn" data-theme-toggle aria-pressed="false" aria-label="Dark mode" title="Switch to dark mode"><span class="icon i-moon" aria-hidden="true"></span></button>
+        <a class="icon-btn" href="reports.html" data-badge aria-label="My reports"><span class="icon i-bell" aria-hidden="true"></span></a>
+        <div class="user-chip">
+          <span class="avatar" aria-hidden="true">ED</span>
+          <span class="user-chip__name">Hi, <strong>Edet Destiny</strong></span>
+        </div>
+      </header>
+
+      <main id="main" class="page" tabindex="-1">
+        <div class="page-header">
+          <h1 class="page-title">Report a safety or facility issue</h1>
+          <nav aria-label="Breadcrumb"><ol class="breadcrumb"><li><a href="index.html" aria-label="CampusCare dashboard"><span class="icon i-house" aria-hidden="true"></span></a></li><li><span aria-current="page">Safety &amp; Facilities</span></li><li><span aria-current="page">New report</span></li></ol></nav>
+        </div>
+        <div class="grid grid--main-aside">
+          <div class="card form-card">
+    <div class="subbar form-card__head">
+            <div class="form-card__row">
+              <span class="tag tag--safety">Safety or facility issue</span>
+              <button type="button" class="btn btn--ghost btn--compact" data-action="save-exit">Save &amp; exit</button>
+            </div>
+            <ol class="stepper" role="list" aria-label="Progress">
+              <li class="stepper__item"><span class="stepper__dot"><span class="icon i-check" aria-hidden="true"></span></span>Issue</li>
+              <li class="stepper__item"><span class="stepper__dot"><span class="icon i-check" aria-hidden="true"></span></span>Location</li>
+              <li class="stepper__item"><span class="stepper__dot"><span class="icon i-check" aria-hidden="true"></span></span>Details</li>
+              <li class="stepper__item"><span class="stepper__dot"><span class="icon i-check" aria-hidden="true"></span></span>Review</li>
+            </ol>
+          </div>
+            <div class="form-card__body">
+            <form id="report-form" novalidate>
+
+              <!-- Triage gate: anyone in danger is sent to a phone, not a queue -->
+              <section class="step" data-step="triage" aria-labelledby="h-triage">
+                            <h2 class="title" id="h-triage">First, is anyone in danger right now?</h2>
+                <p class="lead">For example: someone is injured, there is fire or smoke, a gas smell, or an exposed wire someone is touching.</p>
+                <a class="card path-card path-card--danger" href="emergency.html">
+                  <span class="tile tile--danger"><span class="icon i-siren" aria-hidden="true"></span></span>
+                  <span class="path-card__body">
+                    <span class="path-card__title">Yes, it is an emergency</span>
+                    <span class="path-card__sub">We will show you who to call immediately</span>
+                  </span>
+                </a>
+                <button type="button" class="card path-card path-card--safety" data-action="triage-no">
+                  <span class="tile tile--safety"><span class="icon i-wrench" aria-hidden="true"></span></span>
+                  <span class="path-card__body">
+                    <span class="path-card__title">No, it needs fixing but no one is in danger</span>
+                    <span class="path-card__sub">Continue to the report form (about 1 minute)</span>
+                  </span>
+                </button>
+                <a class="btn btn--ghost btn--back mt-3" href="index.html"><span class="icon i-chevron-left icon--sm" aria-hidden="true"></span>Back to home</a>
+              </section>
+
+              <!-- Step 1: Issue -->
+              <section class="step" data-step="0" aria-labelledby="h-issue" hidden>
+                <h2 class="title title--spaced" id="h-issue">What is the problem?</h2>
+                <fieldset class="field" aria-describedby="err-cat">
+                  <legend class="field__label">Type of issue</legend>
+                  <div class="chips" data-field="cat">
+                    <label class="chip"><input type="radio" name="cat" value="Lighting"><span><span class="icon i-lightbulb" aria-hidden="true"></span>Lighting</span></label>
+                    <label class="chip"><input type="radio" name="cat" value="Door or lock"><span><span class="icon i-door-open" aria-hidden="true"></span>Door or lock</span></label>
+                    <label class="chip"><input type="radio" name="cat" value="Spill or slippery floor"><span><span class="icon i-droplets" aria-hidden="true"></span>Spill or slippery floor</span></label>
+                    <label class="chip"><input type="radio" name="cat" value="Water leak"><span><span class="icon i-droplet" aria-hidden="true"></span>Water leak</span></label>
+                    <label class="chip"><input type="radio" name="cat" value="Exposed wire or socket"><span><span class="icon i-plug-zap" aria-hidden="true"></span>Exposed wire or socket</span></label>
+                    <label class="chip"><input type="radio" name="cat" value="Broken furniture or equipment"><span><span class="icon i-armchair" aria-hidden="true"></span>Broken furniture or equipment</span></label>
+                    <label class="chip"><input type="radio" name="cat" value="Other"><span><span class="icon i-wrench" aria-hidden="true"></span>Other</span></label>
+                  </div>
+                  <p class="error-msg" id="err-cat" data-error-for="cat"></p>
+                  <!-- Smart prompt and the team the report goes to -->
+                  <div data-hint-for="cat" aria-live="polite"></div>
+                </fieldset>
+              </section>
+
+              <!-- Step 2: Location -->
+              <section class="step" data-step="1" aria-labelledby="h-location" hidden>
+                <h2 class="title" id="h-location">Where exactly is it?</h2>
+                <p class="lead">Precise locations get fixed faster. Staff should be able to walk straight to it.</p>
+                <button type="button" class="btn btn--lg btn--block mb-5" data-action="gps"><span class="icon i-locate-fixed" aria-hidden="true"></span>Use my current location</button>
+
+                <div class="field" data-picker>
+                  <label class="field__label" for="loc-query">Building</label>
+                  <span class="field__hint" id="hint-loc">Start typing, or pick a recent place.</span>
+                  <input type="hidden" name="loc">
+                  <div data-picker-search>
+                    <div class="input-icon">
+                      <span class="icon i-search" aria-hidden="true"></span>
+                      <input class="input" id="loc-query" type="text" role="combobox" aria-autocomplete="list" aria-expanded="true" aria-controls="loc-list" aria-describedby="hint-loc err-loc" autocomplete="off" placeholder="e.g. Library, Love Garden, hostel name">
+                    </div>
+                    <ul class="card listbox" id="loc-list" role="listbox" aria-label="Places"></ul>
+                  </div>
+                  <div class="card picked" data-picker-picked hidden>
+                    <span class="icon i-building-2" aria-hidden="true"></span>
+                    <span class="picked__name"></span>
+                    <button type="button" class="btn btn--compact" data-action="change-loc">Change</button>
+                  </div>
+                  <p class="error-msg" id="err-loc" data-error-for="loc"></p>
+                </div>
+
+
+                <div data-when="loc">
+                  <fieldset class="field" aria-describedby="err-floor">
+                    <legend class="field__label">Floor</legend>
+                  <div class="chips" data-field="floor">
+                    <label class="chip"><input type="radio" name="floor" value="Ground"><span>Ground</span></label>
+                    <label class="chip"><input type="radio" name="floor" value="First"><span>First</span></label>
+                    <label class="chip"><input type="radio" name="floor" value="Second"><span>Second</span></label>
+                    <label class="chip"><input type="radio" name="floor" value="Third"><span>Third</span></label>
+                    <label class="chip"><input type="radio" name="floor" value="Outside the building"><span>Outside the building</span></label>
+                  </div>
+                    <p class="error-msg" id="err-floor" data-error-for="floor"></p>
+                  </fieldset>
+
+                  <fieldset class="field">
+                    <legend class="field__label">Spot <span class="optional">(optional)</span></legend>
+                  <div class="chips" data-deselect>
+                    <label class="chip"><input type="radio" name="spot" value="Corridor"><span>Corridor</span></label>
+                    <label class="chip"><input type="radio" name="spot" value="Stairwell"><span>Stairwell</span></label>
+                    <label class="chip"><input type="radio" name="spot" value="Entrance"><span>Entrance</span></label>
+                    <label class="chip"><input type="radio" name="spot" value="Toilet"><span>Toilet</span></label>
+                    <label class="chip"><input type="radio" name="spot" value="Room"><span>Room</span></label>
+                    <label class="chip"><input type="radio" name="spot" value="Walkway"><span>Walkway</span></label>
+                  </div>
+                  </fieldset>
+
+                  <div class="field" data-when="spot=Room">
+                    <label class="field__label" for="f-room">Room number or name</label>
+                    <input class="input" id="f-room" name="room" type="text" maxlength="30" autocomplete="off" placeholder="e.g. Lab 3">
+                  </div>
+                </div>
+              </section>
+
+              <!-- Step 3: Seriousness and evidence -->
+              <section class="step" data-step="2" aria-labelledby="h-serious" hidden>
+                <h2 class="title title--spaced" id="h-serious">How serious is it?</h2>
+                <fieldset class="field" aria-describedby="err-impact">
+                  <legend class="sr-only">How serious is it?</legend>
+                  <div class="choices" data-field="impact">
+                    <label class="card choice"><input type="radio" name="impact" value="minor"><span class="choice__body"><span class="choice__title">Minor inconvenience</span><span class="choice__sub">Annoying, but no one will get hurt</span></span></label>
+                    <label class="card choice"><input type="radio" name="impact" value="injury"><span class="choice__body"><span class="choice__title">Could cause injury</span><span class="choice__sub">Someone could trip, slip, or be in the dark</span></span></label>
+                    <label class="card choice"><input type="radio" name="impact" value="blocking"><span class="choice__body"><span class="choice__title">Blocking access</span><span class="choice__sub">A door, toilet or room cannot be used</span></span></label>
+                  </div>
+                  <p class="error-msg" id="err-impact" data-error-for="impact"></p>
+                </fieldset>
+
+                <div class="field">
+                  <label class="field__label" for="f-desc">What did you see? <span class="optional">(optional)</span></label>
+                  <span class="field__hint" id="hint-desc">What is wrong, exactly where, and since when. Add as much detail as helps the team.</span>
+                  <textarea class="textarea" id="f-desc" name="desc" maxlength="600" aria-describedby="hint-desc" placeholder="e.g. Two lights at the back exit are off. Very dark after 6pm."></textarea>
+                  <p class="counter" aria-hidden="true"><span data-count-for="desc">0</span>/600</p>
+                </div>
+
+                <div class="field" data-photo-field>
+                  <span class="field__label">Photo <span class="optional">(optional)</span></span>
+                  <span class="field__hint">Show the problem and something nearby (a door number or sign) so staff can find it. Avoid capturing people&rsquo;s faces.</span>
+                  <input type="hidden" name="photo">
+                  <input type="hidden" name="photoData">
+                  <div class="photo-drop" data-photo-drop>
+                    <div data-photo-empty>
+                      <span class="photo-drop__icon"><span class="icon i-camera" aria-hidden="true"></span></span>
+                      <div class="photo-drop__actions">
+                        <label class="btn btn--primary photo-take"><span class="icon i-camera" aria-hidden="true"></span>Take a photo<input class="sr-only" type="file" accept="image/*" capture="environment" data-photo-input></label>
+                        <label class="btn"><span class="icon i-image" aria-hidden="true"></span>Upload a photo<input class="sr-only" type="file" accept="image/jpeg,image/png,image/webp" data-photo-input></label>
+                      </div>
+                      <p class="photo-drop__note">JPG, PNG or WebP, up to 10 MB<span class="photo-drop__drag">. You can also drag a photo here</span>.</p>
+                    </div>
+                    <div data-photo-filled hidden>
+                      <img class="photo-thumb" data-photo-img alt="">
+                      <p class="photo-drop__meta" data-photo-name></p>
+                      <div class="photo-drop__actions">
+                        <label class="btn btn--compact"><span class="icon i-image" aria-hidden="true"></span>Replace<input class="sr-only" type="file" accept="image/jpeg,image/png,image/webp" data-photo-input></label>
+                        <button type="button" class="btn btn--compact" data-action="remove-photo"><span class="icon i-trash-2" aria-hidden="true"></span>Remove</button>
+                      </div>
+                    </div>
+                  </div>
+                  <p class="error-msg" data-error-for="photo"></p>
+                </div>
+              </section>
+
+              <!-- Step 4: Review -->
+              <section class="step" data-step="3" aria-labelledby="h-review" hidden>
+                <div class="notice notice--danger notice--stacked" data-submit-error hidden>
+                  <span class="icon i-wifi-off" aria-hidden="true"></span>
+                  <p><strong>We could not send your report.</strong><br>Your connection dropped. Nothing is lost: your answers are saved on this device. Check your signal and press <strong>Try again</strong>.</p>
+                </div>
+                <h2 class="title" id="h-review">Check and send</h2>
+                <p class="lead">Tap Edit to change anything. Nothing is sent until you press Submit.</p>
+                <div data-review></div>
+
+                <!-- Anonymity: the consequence of each choice is stated next to it -->
+                <h2 class="section-title">Who can see your name?</h2>
+                <fieldset class="field">
+                  <legend class="sr-only">Who can see your name?</legend>
+                  <label class="card choice"><input type="radio" name="anon" value="named" checked><span class="choice__body"><span class="choice__title">Share my name with the Facilities team</span><span class="choice__sub">They can message you if they need more detail. Your name is never shown to other students.</span></span><span class="icon i-user-round" aria-hidden="true"></span></label>
+                  <label class="card choice"><input type="radio" name="anon" value="anon"><span class="choice__body"><span class="choice__title">Report anonymously</span><span class="choice__sub">Your name and email are not stored with this report. You will get a tracking code to check progress, but staff cannot contact you.</span></span><span class="icon i-eye-off" aria-hidden="true"></span></label>
+                </fieldset>
+              </section>
+
+            </form>
+            </div>
+    <footer class="actionbar">
+            <button type="button" class="btn btn--lg" data-action="back">Cancel</button>
+            <button type="button" class="btn btn--primary btn--lg" data-action="next">Continue</button>
+          </footer>
+          </div>
+          <aside class="card aside-card" aria-labelledby="aside-title">
+            <div class="card__head"><h2 class="card__title card__title--sm" id="aside-title">Who fixes what</h2></div>
+            <div class="card__body">
+              <p>Your report goes straight to the right team:</p>
+              <ul class="steps-list">
+                <li><strong>Electrical Maintenance</strong>: lights, sockets, wires</li>
+                <li><strong>Hostel Admin</strong>: doors, locks, furniture</li>
+                <li><strong>Plumbing</strong>: leaks, taps, toilets</li>
+                <li><strong>Cleaning Services</strong>: spills, slippery floors</li>
+              </ul>
+              <p><strong>Someone in danger?</strong> Do not wait for a reply. Call Air Police on <a href="tel:08061771734">0806&nbsp;177&nbsp;1734</a>.</p>
+            </div>
+          </aside>
+        </div>
+      </main>
+
+      <footer class="site-footer">2026, AFIT CICT · CampusCare module prototype (CSC441 Group 10). Sample data only.</footer>
+    </div>
+  </div>
+
+  <div id="toasts" class="toast-region"></div>
+  <div id="announcer" class="sr-only" aria-live="polite"></div>
+</body>
+</html>
